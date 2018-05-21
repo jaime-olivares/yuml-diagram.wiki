@@ -4,7 +4,7 @@ The yUML syntax is based on the samples provided in [yuml.me](http://yuml.me). T
 
 ## Comments and directives
 
-The following extension supports comments and directives out of the original yUML syntax. They are similar to other languages' inline comments, starting with a double slash.
+The following syntax supports comments and directives out of the original yUML syntax. They are similar to other languages' inline comments, starting with a double slash.
 
 Directives are required for modifying the rendering behavior and shall be placed at the beginning of the file, before any yUML statement. The *type* directive is the unique mandatory one.
 

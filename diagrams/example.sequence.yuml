@@ -5,4 +5,4 @@
 [:Computer]newEmail>[:Server]
 [:Server]reponse.>[:Computer]
 [:Computer]downloadEmail>[:Server]
-[:Computer]deleteOldEmail>[:Server]
+[:Computer]deleteOldEmail async>>[:Server]

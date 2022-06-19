@@ -1,2 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="318" height="326">
-<defs><marker id="arrow-filled" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 6,3 0,6z" style="stroke: none; fill: black;"></path></marker><marker id="arrow-open" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 6,3 0,6" style="stroke-width: 1; fill: none; stroke: black;"></path></marker></defs><rect width="96.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="10" y="20"></rect><g><text fill="black" font-family="Helvetica,sans-Serif" x="58.25" y="39" style="text-anchor: middle; alignment-baseline: central;">:Computer</text></g><rect width="96.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="10" y="268"></rect><g><text fill="black" font-family="Helvetica,sans-Serif" x="58.25" y="287" style="text-anchor: middle; alignment-baseline: central;">:Computer</text></g><path d="M58.25,58 v210" style="stroke-width: 1; fill: none; stroke: black;"></path><rect width="79.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="208.5" y="20"></rect><g><text fill="black" font-family="Helvetica,sans-Serif" x="248.25" y="39" style="text-anchor: middle; alignment-baseline: central;">:Server</text></g><rect width="79.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="208.5" y="268"></rect><g><text fill="black" font-family="Helvetica,sans-Serif" x="248.25" y="287" style="text-anchor: middle; alignment-baseline: central;">:Server</text></g><path d="M248.25,58 v210" style="stroke-width: 1; fill: none; stroke: black;"></path><g><text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="83" style="text-anchor: middle; alignment-baseline: central;">sendUnsentEmail</text></g><path d="M58.25,96 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path><g><text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="121" style="text-anchor: middle; alignment-baseline: central;">newEmail</text></g><path d="M58.25,134 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path><g><text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="159" style="text-anchor: middle; alignment-baseline: central;">reponse</text></g><path d="M248.25,172 h-190" style="stroke-width: 1; fill: none; stroke: black;" stroke-dasharray="7,4" marker-end="url(#arrow-filled)"></path><g><text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="197" style="text-anchor: middle; alignment-baseline: central;">downloadEmail</text></g><path d="M58.25,210 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path><g><text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="235" style="text-anchor: middle; alignment-baseline: central;">deleteOldEmail async</text></g><path d="M58.25,248 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-open)"></path></svg>
+<defs>
+    <marker id="arrow-filled" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M0,0 6,3 0,6z" style="stroke: none; fill: black;"></path>
+    </marker>
+    <marker id="arrow-open" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M0,0 6,3 0,6" style="stroke-width: 1; fill: none; stroke: black;"></path>
+    </marker>
+</defs>
+<rect width="318" height="326" style="stroke-width: 1; fill: white; stroke: transparent;" x="0" y="0"></rect>
+
+<rect width="96.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="10" y="20"></rect>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="58.25" y="39" style="text-anchor: middle; alignment-baseline: central;">:Computer</text>
+</g>
+<rect width="96.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="10" y="268"></rect>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="58.25" y="287" style="text-anchor: middle; alignment-baseline: central;">:Computer</text>
+</g>
+<path d="M58.25,58 v210" style="stroke-width: 1; fill: none; stroke: black;"></path>
+<rect width="79.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="208.5" y="20"></rect>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="248.25" y="39" style="text-anchor: middle; alignment-baseline: central;">:Server</text>
+</g>
+<rect width="79.5" height="38" style="stroke-width: 1; fill: none; stroke: black;" x="208.5" y="268"></rect>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="248.25" y="287" style="text-anchor: middle; alignment-baseline: central;">:Server</text>
+</g>
+<path d="M248.25,58 v210" style="stroke-width: 1; fill: none; stroke: black;"></path>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="83" style="text-anchor: middle; alignment-baseline: central;">sendUnsentEmail</text>
+</g>
+<path d="M58.25,96 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="121" style="text-anchor: middle; alignment-baseline: central;">newEmail</text>
+</g>
+<path d="M58.25,134 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="159" style="text-anchor: middle; alignment-baseline: central;">reponse</text>
+</g>
+<path d="M248.25,172 h-190" style="stroke-width: 1; fill: none; stroke: black;" stroke-dasharray="7,4" marker-end="url(#arrow-filled)"></path>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="197" style="text-anchor: middle; alignment-baseline: central;">downloadEmail</text>
+</g>
+<path d="M58.25,210 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-filled)"></path>
+<g>
+    <text fill="black" font-family="Helvetica,sans-Serif" x="153.25" y="235" style="text-anchor: middle; alignment-baseline: central;">deleteOldEmail async</text>
+</g>
+<path d="M58.25,248 h190" style="stroke-width: 1; fill: none; stroke: black;" marker-end="url(#arrow-open)"></path>
+</svg>

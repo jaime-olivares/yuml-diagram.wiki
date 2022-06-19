@@ -50,7 +50,7 @@ The following constructions were taken from the _yuml.me_ page for class diagram
 | Cardinality   | `[Customer]<1-1..2>[Address]`                   |
 | Labels        | `[Person]customer-billingAddress[Address]`      |
 | Notes         | `[Address]-[note: Value Object]`                |
-| Full Class    | `[Customer|Forename;Surname;Email|Save()]`      |
+| Full Class    | `[Customer\|Forename;Surname;Email|Save()]`     |
 | Color splash  | `[Customer{bg:orange}]<>1->\*[Order{bg:green}]` |
 
 ### Example

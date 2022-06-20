@@ -174,7 +174,7 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the activ
 | Activity        | `(Find Products)`                                                                           |
 | Flow            | `(start)->(Find Products)`                                                                  |
 | Multiple Assoc. | `(start)->(Find Products)->(end)`                                                           |
-| Complex case    | `(Simulator running)[Pause]->(Simulator paused)[Unpause]-> \| (Simulator running)`          |
+| Complex case    | `(Simulator running)[Pause]->(Simulator paused)[Unpause]->(Simulator running)`              |
 | Note            | `(state)-(note: a note here)`                                                               |
 
 ````
@@ -186,7 +186,7 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the activ
 (Simulator running)[Stop]->(end)
 (Log retrieval)[Continue]->(Simulator running)
 (Simulator paused)[Unpause]->(Simulator running)
-(Simulator paused)[Data requested]->(Log retrieval|do / output log)
+(Simulator paused)[Data requested]->(Log retrieval)
 (Log retrieval)->(end)
 ````
 

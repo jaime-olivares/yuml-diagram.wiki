@@ -97,8 +97,8 @@ The following constructions were taken from the _yuml.me_ page for use-case diag
 | ----------------- | --------------------------------------- |
 | Use Case          | `(Login)`                               |
 | Actor             | `[Customer]`                            |
-| <<Extend>>        | `(Login)<(Forgot Password)`             |
-| <<Include>>       | `(Register)>(Confirm Email)`            |
+| \<\<Extend\>\>    | `(Login)<(Forgot Password)`             |
+| \<\<Include\>\>   | `(Register)>(Confirm Email)`            |
 | Actor Inheritance | `[Admin]^[User]`                        |
 | Note              | `[Admin]-(note: Most privilidged user)` |
 

@@ -64,7 +64,7 @@ The following constructions were taken from the _yuml.me_ page for class diagram
 [Customer]<>1-orders 0..*>[Order]
 [Order]++*-*>[LineItem]
 [Order]-1>[DeliveryMethod]
-[Order]*-*>[Product|EAN_Code|promo_price()]
+[Order]*-*>[Product|EAN_Code;Description;ListPrice|promo_price()]
 [Category]<->[Product]
 [DeliveryMethod]^[National]
 [DeliveryMethod]^[International]

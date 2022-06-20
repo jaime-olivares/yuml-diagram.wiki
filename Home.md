@@ -147,7 +147,7 @@ The following constructions were taken from the _yuml.me_ page for activity diag
 | Multiple Assoc.   | `(start)->(Find Products)->(end)`                                                      |
 | Decisions         | `(start)-><d1>`                                                                        |
 | Decisions w/Label | `(start)-><d1>logged in->(Show Dashboard)` <br>`<d1>not logged in-> (Show Login Page)` |
-| Parallel          | `(Action 1)->|a| <br>`<br>and `(Action 2)->|a|`                                        |
+| Parallel          | `(Action 1)->\|a\| <br>`<br>and `(Action 2)->\|a\|`                                    |
 
 ### Example
 

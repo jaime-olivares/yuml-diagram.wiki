@@ -204,19 +204,18 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the class
 | Note           | `[node1]-[note: a note here]` |
 
 ````
-// {type:package}
+// {type:deployment}
 // {generate:true}
-[Elegibility & Benefits]->[Elegibility Search]
-[Remittances] -> [Remittance Search]
-[Notifications] -> [Notification Search]
-[Check Claim Status] -> [Claim Search]
-[Submit a Claim Online] -> [Patient Search]
-[Physician/Provider Directory]
-[Remittance Search] -> [Search]
-[Notification Search] -> [Search]
-[Claim Search] -> [Search]
-[Patient Search] -> [Search]
-[Eligibility Search] -> [Search]
+
+[Presentation Server]-[Policy Server]
+[Policy Server]-[Document Server]
+[Product Server]-[Document Server]
+[Document Server]ASP.Net-[Workstation]
+[Policy Server]-[Database Server]
+[Product Server]-[Database Server]
+[Policy Server]-[note: To be clustered to meet throughput needs{bg:cornsilk}]
+[Policy Server]-[Directory Server]
+[Policy Server]-[Underwriting & Rating Server]
 ````
 
 ![deployment diagram](./diagrams/example.deployment.svg)
@@ -270,7 +269,7 @@ Cancel activation box [Source])X
 
 ## Package diagram
 
-This syntax is not officially defined in _yuml.me_, and is inspired on the class diagram:
+This syntax is not officially defined in _yuml.me_, and is inspired by the class diagram:
 
 | Item          | Example                          |
 | ------------- | -------------------------------- |
@@ -280,20 +279,19 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the class
 | Note          | `[package1]-[note: a note here]` |
 
 ````
-
-// {type:deployment}
+// {type:package}
 // {generate:true}
-
-[Presentation Server]-[Policy Server]
-[Policy Server]-[Document Server]
-[Product Server]-[Document Server]
-[Document Server]ASP.Net-[Workstation]
-[Policy Server]-[Database Server]
-[Product Server]-[Database Server]
-[Policy Server]-[note: To be clustered to meet throughput needs{bg:cornsilk}]
-[Policy Server]-[Directory Server]
-[Policy Server]-[Underwriting & Rating Server]
-
+[Elegibility & Benefits]->[Elegibility Search]
+[Remittances] -> [Remittance Search]
+[Notifications] -> [Notification Search]
+[Check Claim Status] -> [Claim Search]
+[Submit a Claim Online] -> [Patient Search]
+[Physician/Provider Directory]
+[Remittance Search] -> [Search]
+[Notification Search] -> [Search]
+[Claim Search] -> [Search]
+[Patient Search] -> [Search]
+[Eligibility Search] -> [Search]
 ````
 
 ![package diagram](diagrams/example.package.svg)

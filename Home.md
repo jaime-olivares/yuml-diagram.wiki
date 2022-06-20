@@ -1,6 +1,6 @@
 # yUML syntax
 
-The yUML syntax is based on the samples provided in [yuml.me](http://yuml.me). There is not a formal documentation, so this page pretends to centralize the information gathered, plus some proposed extensions for new diagram types.
+The yUML syntax is based on the samples provided in [yuml.me](http://yuml.me). There is no formal documentation, so this page pretends to centralize the information gathered, plus some proposed extensions for new diagram types.
 
 ## Comments and directives
 
@@ -56,7 +56,6 @@ The following constructions were taken from the _yuml.me_ page for class diagram
 ### Example
 
 ````
-
 // {type:class}
 // {direction:topDown}
 // {generate:true}
@@ -69,7 +68,6 @@ The following constructions were taken from the _yuml.me_ page for class diagram
 [Category]<->[Product]
 [DeliveryMethod]^[National]
 [DeliveryMethod]^[International]
-
 ````
 
 ![class diagram example](./diagrams/example.class.svg)
@@ -81,12 +79,10 @@ The following constructions were taken from the _yuml.me_ page for class diagram
 
 ### Association classes
 
-A non-standard syntax has been added for supporting association classes. For any class-association-class construct (typically many-to-many), just append another class in the same expression, as:
+A non-standard syntax has been added for supporting association classes. For any class-association-class construct (typically many-to-many), just append another class in the same expression as:
 
 ````
-
 [Invoice]<*-*>[Products][Invoice Item]
-
 ````
 
 ## Use-case diagram
@@ -105,7 +101,6 @@ The following constructions were taken from the _yuml.me_ page for use-case diag
 ### Example
 
 ````
-
 // {type:usecase}
 // {direction:leftToRight}
 // {generate:true}
@@ -125,7 +120,6 @@ The following constructions were taken from the _yuml.me_ page for use-case diag
 (Download Docs)
 [Site Maintainer]-(Post New Event to the Web Site)
 [User]-(View Events)
-
 ````
 
 ![use-case diagram](diagrams/example.use-case.svg)
@@ -152,7 +146,6 @@ The following constructions were taken from the _yuml.me_ page for activity diag
 ### Example
 
 ````
-
 // {type:activity}
 // {generate:true}
 
@@ -160,7 +153,6 @@ The following constructions were taken from the _yuml.me_ page for activity diag
 <a>[kettle full]->|b|->(Boil Kettle)->|c|
 |b|->(Add Tea Bag)->(Add Milk)->|c|->(Pour Water)
 (Pour Water)->(end)
-
 ````
 
 ![activity diagram](./diagrams/example.activity.svg)
@@ -186,7 +178,6 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the activ
 | Note            | `(state)-(note: a note here)`                                                               |
 
 ````
-
 // {type:state}
 // {generate:true}
 
@@ -197,7 +188,6 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the activ
 (Simulator paused)[Unpause]->(Simulator running)
 (Simulator paused)[Data requested]->(Log retrieval|do / output log)
 (Log retrieval)->(end)
-
 ````
 
 ![state diagram](./diagrams/example.state.svg)
@@ -214,20 +204,19 @@ This syntax is not officially defined in _yuml.me_, and is inspired on the class
 | Note           | `[node1]-[note: a note here]` |
 
 ````
-
-// {type:deployment}
+// {type:package}
 // {generate:true}
-
-[Presentation Server]-[Policy Server]
-[Policy Server]-[Document Server]
-[Product Server]-[Document Server]
-[Document Server]ASP.Net-[Workstation]
-[Policy Server]-[Database Server]
-[Product Server]-[Database Server]
-[Policy Server]-[note: To be clustered to meet throughput needs{bg:cornsilk}]
-[Policy Server]-[Directory Server]
-[Policy Server]-[Underwriting & Rating Server]
-
+[Elegibility & Benefits]->[Elegibility Search]
+[Remittances] -> [Remittance Search]
+[Notifications] -> [Notification Search]
+[Check Claim Status] -> [Claim Search]
+[Submit a Claim Online] -> [Patient Search]
+[Physician/Provider Directory]
+[Remittance Search] -> [Search]
+[Notification Search] -> [Search]
+[Claim Search] -> [Search]
+[Patient Search] -> [Search]
+[Eligibility Search] -> [Search]
 ````
 
 ![deployment diagram](./diagrams/example.deployment.svg)

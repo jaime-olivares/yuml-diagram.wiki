@@ -6,5 +6,5 @@
 (Simulator running)[Stop]->(end)
 (Log retrieval)[Continue]->(Simulator running)
 (Simulator paused)[Unpause]->(Simulator running)
-(Simulator paused)[Data requested]->(Log retrieval|do / output log)
+(Simulator paused)[Data requested]->(Log retrieval)
 (Log retrieval)->(end)
